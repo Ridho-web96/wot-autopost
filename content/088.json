@@ -1,0 +1,50 @@
+{
+ "nomor": 88,
+ "rubrik": "What to Know",
+ "logo": "WOT",
+ "jenis": "Carousel",
+ "slides": [
+  {
+   "headline": "SEBELUM BERANGKAT BARENG ANAK, CEK 8 HAL INI.",
+   "sub": "Tarik napas, cek ulang",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "Cek 1: jam buka",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "Cek 2: tiket",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "Cek 3: parkir",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "Cek 4: cuaca",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "Cek 5: bawa anak",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "Cek 6: bekal dan air minum",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "Cek 7: baterai ponsel dan uang tunai",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "Cek 8: rute dan titik temu",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "SIMPAN!",
+   "sub": "Tinggal pilih. Sisanya kami cek.",
+   "footer": "@whatsontangerang.id"
+  }
+ ]
+}

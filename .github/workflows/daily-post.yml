@@ -1,0 +1,25 @@
+name: daily-post
+on:
+  schedule: [{cron: "7 * * * *"}]   # tiap jam; publisher hanya menayangkan baris yang jadwalnya (WIB) sudah lewat
+  workflow_dispatch:
+concurrency: {group: daily-post, cancel-in-progress: false}
+permissions: {contents: write}
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements.txt
+      - run: python tools/lint.py --only-approved || true
+      - name: Publish
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          MEDIA_BASE_URL: ${{ vars.MEDIA_BASE_URL }}
+          PUBLISH: ${{ vars.PUBLISH }}      # isi variabel repo PUBLISH=1 HANYA setelah dry-run Anda setujui
+        run: python tools/ig_publish.py
+      - name: Simpan hasil ke queue
+        run: |
+          git config user.name "wot-bot"; git config user.email "bot@users.noreply.github.com"
+          git add queue/queue.csv && (git diff --cached --quiet || git commit -m "queue: update status" && git push)

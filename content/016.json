@@ -1,0 +1,20 @@
+{
+ "nomor": 16,
+ "rubrik": "What's Coming",
+ "logo": "WOT",
+ "jenis": "Feeds",
+ "slides": [
+  {
+   "headline": "EVENT MASUK KALENDER KAMI HANYA SETELAH 4 LANGKAH INI DICEK.",
+   "sub": "Kami cek setiap event",
+   "points": [
+    "Langkah 1: cek sumber resmi",
+    "Langkah 2: cek kontak",
+    "Langkah 3: cek tanggal",
+    "Langkah 4: perbarui"
+   ],
+   "cta": "KIRIM EVENTMU!",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  }
+ ]
+}

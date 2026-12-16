@@ -1,0 +1,19 @@
+{
+ "nomor": 42,
+ "rubrik": "What's Local",
+ "logo": "WOT",
+ "jenis": "Feeds",
+ "slides": [
+  {
+   "headline": "TEMPAT FAVORIT KELUARGAMU DI TANGERANG DI MANA? KIRIM 1, KAMI CEK DAN TAMPILKAN.",
+   "sub": "Rekomendasi yang tidak ada di iklan",
+   "points": [
+    "Pertanyaan: tempat favorit tetanggamu?",
+    "Syarat: sebutkan area dan alasan",
+    "Pilihan terbaik kami tampilkan"
+   ],
+   "cta": "ISI!",
+   "footer": "Jawab di komentar"
+  }
+ ]
+}

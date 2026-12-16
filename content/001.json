@@ -1,0 +1,34 @@
+{
+ "nomor": 1,
+ "rubrik": "What's On Weekend",
+ "logo": "WOT",
+ "jenis": "Reels",
+ "slides": [
+  {
+   "headline": "2 HARI LIBUR DI TANGERANG. KAMI CEK DULU, KAMU TINGGAL PILIH.",
+   "sub": "Kota, 3 janji, 1 tagline: Tinggal pilih. Sisanya kami cek.",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "Lengkap: harga, jam, lokasi, parkir, ramah anak",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "Jujur: ada Catatan WOT dan label kolaborasi",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "Terkurasi: 3-5 pilihan, bukan 20",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "Tagline: Tinggal pilih. Sisanya kami cek.",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "FOLLOW DAN KIRIM KE PASANGANMU!",
+   "sub": "Tinggal pilih. Sisanya kami cek.",
+   "footer": "@whatsontangerang.id"
+  }
+ ]
+}

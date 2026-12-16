@@ -1,0 +1,19 @@
+{
+ "nomor": 97,
+ "rubrik": "What's Missing",
+ "logo": "WOT",
+ "jenis": "Feeds",
+ "slides": [
+  {
+   "headline": "TERIMA KASIH, WARGA TANGERANG YANG MENGIRIM INFO. INI 1 YANG SUDAH KAMI CEK.",
+   "sub": "Kontribusimu kami hargai",
+   "points": [
+    "Daftar kontributor",
+    "Ajakan kirim",
+    "Cara kirim"
+   ],
+   "cta": "GABUNG!",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  }
+ ]
+}

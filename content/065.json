@@ -1,0 +1,19 @@
+{
+ "nomor": 65,
+ "rubrik": "What's Calm",
+ "logo": "WOT",
+ "jenis": "Feeds",
+ "slides": [
+  {
+   "headline": "KALAU ADA 2 JAM KOSONG, KAMU MAU BELAJAR APA? PILIH SATU.",
+   "sub": "Satu pertanyaan, jawaban beragam",
+   "points": [
+    "Opsi: seni",
+    "Opsi: kuliner",
+    "Opsi: bahasa"
+   ],
+   "cta": "VOTE!",
+   "footer": "Jawab di komentar"
+  }
+ ]
+}

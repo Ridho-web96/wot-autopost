@@ -1,0 +1,20 @@
+{
+ "nomor": 100,
+ "rubrik": "What's Your Weekend",
+ "logo": "WOT",
+ "jenis": "Feeds",
+ "slides": [
+  {
+   "headline": "DARI 30 HARI INI, KONTEN FAVORITMU YANG MANA? PILIH SATU.",
+   "sub": "Kamu yang menentukan konten berikutnya",
+   "points": [
+    "Opsi: What's Family",
+    "Opsi: Serba diSerbu",
+    "Opsi: What's Free",
+    "Opsi: What's Coming"
+   ],
+   "cta": "VOTE!",
+   "footer": "Jawab di komentar"
+  }
+ ]
+}

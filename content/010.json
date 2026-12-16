@@ -1,0 +1,34 @@
+{
+ "nomor": 10,
+ "rubrik": "What's Family",
+ "logo": "WOT",
+ "jenis": "Reels",
+ "slides": [
+  {
+   "headline": "KATANYA RAMAH ANAK. DI GADING SERPONG, KAMI CEK SAMPAI TOILETNYA.",
+   "sub": "Kami cek toilet, stroller, dan area main di lapangan",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "Adegan 1: toilet (bersih atau tidak)",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "Adegan 2: jalur stroller",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "Adegan 3: area main (aman atau tidak)",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "Adegan 4: verdict dan Catatan WOT",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "LAYAK MENURUTMU?!",
+   "sub": "Tinggal pilih. Sisanya kami cek.",
+   "footer": "@whatsontangerang.id"
+  }
+ ]
+}

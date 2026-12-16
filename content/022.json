@@ -1,0 +1,34 @@
+{
+ "nomor": 22,
+ "rubrik": "What's Inside",
+ "logo": "WOT",
+ "jenis": "Reels",
+ "slides": [
+  {
+   "headline": "PLAYGROUND INDOOR GADING SERPONG: BERSIH ATAU TIDAK? KAMI CEK LANGSUNG.",
+   "sub": "Bersih atau tidak, ramai atau tidak",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "Adegan 1: area bermain",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "Adegan 2: kebersihan toilet dan lantai",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "Adegan 3: jumlah anak per jam",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "Adegan 4: verdict",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "LAYAK?!",
+   "sub": "Tinggal pilih. Sisanya kami cek.",
+   "footer": "@whatsontangerang.id"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "nomor": 78,
+ "rubrik": "What's Up, Tang",
+ "logo": "WOT",
+ "jenis": "Feeds",
+ "slides": [
+  {
+   "headline": "WARGA SINI TAHU 1 TEMPAT YANG BELUM KAMI TAHU? KIRIM, KAMI CEK UNTUK WEEKEND KELUARGA.",
+   "sub": "Pengetahuan lokal itu berharga",
+   "points": [
+    "Pertanyaan: kebiasaan warga yang kami belum tahu?",
+    "Cara menjawab",
+    "Pilihan terbaik kami tampilkan"
+   ],
+   "cta": "ISI!",
+   "footer": "Jawab di komentar"
+  }
+ ]
+}

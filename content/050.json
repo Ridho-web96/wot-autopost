@@ -1,0 +1,20 @@
+{
+ "nomor": 50,
+ "rubrik": "What's the Plan",
+ "logo": "WOT",
+ "jenis": "Feeds",
+ "slides": [
+  {
+   "headline": "RUTE KAWASAN MANA YANG KAMU MAU? BSD, BINTARO, ATAU GADING SERPONG?",
+   "sub": "Kamu yang menentukan",
+   "points": [
+    "Opsi: BSD",
+    "Opsi: Gading Serpong",
+    "Opsi: Pamulang",
+    "Opsi: Bintaro"
+   ],
+   "cta": "VOTE!",
+   "footer": "Jawab di komentar"
+  }
+ ]
+}

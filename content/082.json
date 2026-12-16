@@ -1,0 +1,38 @@
+{
+ "nomor": 82,
+ "rubrik": "What's Your Type",
+ "logo": "WOT",
+ "jenis": "Carousel",
+ "slides": [
+  {
+   "headline": "BAWA BALITA? CEK 5 HAL INI DULU SEBELUM BERANGKAT.",
+   "sub": "Siap-siap sebelum berangkat",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "Stroller dan ruang menyusui",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "Area main yang aman",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "Toilet bersih",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "Jam sepi",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "Parkir dekat",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "SIMPAN!",
+   "sub": "Tinggal pilih. Sisanya kami cek.",
+   "footer": "@whatsontangerang.id"
+  }
+ ]
+}

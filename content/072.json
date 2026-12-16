@@ -1,0 +1,19 @@
+{
+ "nomor": 72,
+ "rubrik": "What's Next",
+ "logo": "WOT",
+ "jenis": "Feeds",
+ "slides": [
+  {
+   "headline": "KAWASAN TANGERANG MANA YANG KAMU PANTAU TAHUN DEPAN UNTUK KELUARGA? PILIH SATU.",
+   "sub": "Hasil bulan depan",
+   "points": [
+    "Opsi kawasan: Pagedangan",
+    "Opsi kawasan: Cikupa-Curug",
+    "Opsi kawasan: lainnya"
+   ],
+   "cta": "VOTE!",
+   "footer": "Jawab di komentar"
+  }
+ ]
+}

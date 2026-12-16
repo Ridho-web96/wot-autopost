@@ -1,0 +1,38 @@
+{
+ "nomor": 95,
+ "rubrik": "What's Missing",
+ "logo": "WOT",
+ "jenis": "Carousel",
+ "slides": [
+  {
+   "headline": "EVENT ATAU TEMPATMU BELUM ADA DI SINI? KIRIM DENGAN 5 INFO INI.",
+   "sub": "Cepat dan mudah",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "Nama event atau tempat",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "Tanggal, jam, lokasi",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "Harga",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "Kontak resmi",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "Foto",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "KIRIM!",
+   "sub": "Tinggal pilih. Sisanya kami cek.",
+   "footer": "@whatsontangerang.id"
+  }
+ ]
+}

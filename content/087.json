@@ -1,0 +1,20 @@
+{
+ "nomor": 87,
+ "rubrik": "What's the Deal",
+ "logo": "WOT",
+ "jenis": "Feeds",
+ "slides": [
+  {
+   "headline": "PROMO MASUK WOT HANYA BILA LOLOS 5 KRITERIA INI.",
+   "sub": "Promo kami tidak asal tayang",
+   "points": [
+    "Harga jelas",
+    "Syarat jelas",
+    "Berlaku nyata",
+    "Tidak ada biaya tersembunyi"
+   ],
+   "cta": "KIRIM PROMOMU!",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  }
+ ]
+}

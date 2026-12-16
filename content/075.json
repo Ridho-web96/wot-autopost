@@ -1,0 +1,18 @@
+{
+ "nomor": 75,
+ "rubrik": "What's Better",
+ "logo": "WOT",
+ "jenis": "Feeds",
+ "slides": [
+  {
+   "headline": "HASIL POLL KELUAR: INI PILIHAN KALIAN UNTUK WEEKEND. KENAPA 1 PILIHAN MENANG?",
+   "sub": "Kalian sudah memilih",
+   "points": [
+    "Komentar terbaik",
+    "Tempat berikutnya yang kami adu"
+   ],
+   "cta": "VOTE!",
+   "footer": "Jawab di komentar"
+  }
+ ]
+}

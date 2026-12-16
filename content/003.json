@@ -1,0 +1,19 @@
+{
+ "nomor": 3,
+ "rubrik": "What's On Weekend",
+ "logo": "WOT",
+ "jenis": "Feeds",
+ "slides": [
+  {
+   "headline": "WEEKEND KELUARGAMU: RUMAH, MAKAN, ATAU JALAN? PILIH SATU, KAMI CARIKAN 3 TEMPAT.",
+   "sub": "Tulis di komentar, kami baca semua",
+   "points": [
+    "Opsi A: di rumah, santai",
+    "Opsi B: cari makan",
+    "Opsi C: jalan-jalan"
+   ],
+   "cta": "JAWAB POLL!",
+   "footer": "Jawab di komentar"
+  }
+ ]
+}

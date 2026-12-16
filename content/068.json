@@ -1,0 +1,19 @@
+{
+ "nomor": 68,
+ "rubrik": "What's the Budget",
+ "logo": "WOT",
+ "jenis": "Feeds",
+ "slides": [
+  {
+   "headline": "BUDGET WEEKEND KELUARGAMU BERAPA? PILIH SATU, KAMI CARIKAN RUTENYA.",
+   "sub": "Satu pilihan saja",
+   "points": [
+    "Rp100-200 ribu",
+    "Rp200-500 ribu",
+    "Rp500 ribu ke atas"
+   ],
+   "cta": "VOTE!",
+   "footer": "Jawab di komentar"
+  }
+ ]
+}

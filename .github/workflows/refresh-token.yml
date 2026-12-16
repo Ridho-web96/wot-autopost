@@ -1,0 +1,16 @@
+name: refresh-token
+on:
+  schedule: [{cron: "0 3 1,20 * *"}]   # token IG berlaku 60 hari; perpanjang tiap ~20 hari
+  workflow_dispatch:
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Perpanjang token dan simpan ke secret
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          GH_TOKEN: ${{ secrets.GH_PAT }}   # PAT fine-grained: Secrets (read/write) untuk repo ini
+        run: |
+          NEW=$(curl -sf "https://graph.instagram.com/refresh_access_token?grant_type=ig_refresh_token&access_token=$IG_TOKEN" | python3 -c "import sys,json;print(json.load(sys.stdin)['access_token'])")
+          echo "::add-mask::$NEW"
+          gh secret set IG_TOKEN --repo "$GITHUB_REPOSITORY" --body "$NEW"

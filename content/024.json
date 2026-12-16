@@ -1,0 +1,38 @@
+{
+ "nomor": 24,
+ "rubrik": "Must Try",
+ "logo": "WOT",
+ "jenis": "Carousel",
+ "slides": [
+  {
+   "headline": "TIDAK ADA TEMPAT YANG BISA MEMBAYAR UNTUK LOLOS. INI 5 KRITERIA KAMI.",
+   "sub": "Pilihan kami tidak bisa dibeli",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "Kriteria 1: harga transparan",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "Kriteria 2: fasilitas",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "Kriteria 3: parkir dan akses",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "Kriteria 4: kebersihan",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "Kriteria 5: konsistensi",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "SIMPAN!",
+   "sub": "Tinggal pilih. Sisanya kami cek.",
+   "footer": "@whatsontangerang.id"
+  }
+ ]
+}

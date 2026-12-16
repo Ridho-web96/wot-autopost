@@ -1,0 +1,20 @@
+{
+ "nomor": 40,
+ "rubrik": "What's Moving",
+ "logo": "WOT",
+ "jenis": "Feeds",
+ "slides": [
+  {
+   "headline": "OLAHRAGA PAGI WEEKEND: JALAN SANTAI, JOGGING, ATAU SEPEDA? PILIH SATU.",
+   "sub": "Mulai dari yang paling ringan",
+   "points": [
+    "Lari",
+    "Jalan",
+    "Sepeda",
+    "Pilih satu, ceritakan di komentar"
+   ],
+   "cta": "VOTE!",
+   "footer": "Jawab di komentar"
+  }
+ ]
+}

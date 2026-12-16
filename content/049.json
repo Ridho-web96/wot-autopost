@@ -1,0 +1,34 @@
+{
+ "nomor": 49,
+ "rubrik": "What's the Plan",
+ "logo": "WOT",
+ "jenis": "Reels",
+ "slides": [
+  {
+   "headline": "KAMI JALANI RUTE GADING SERPONG SEHARI PENUH. INI HASILNYA, TERMASUK YANG MELESET.",
+   "sub": "Kami jalani, termasuk yang tidak berjalan lancar",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "Adegan 1: titik awal",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "Adegan 2: titik kedua",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "Adegan 3: yang meleset",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "Adegan 4: verdict rute",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "COBA!",
+   "sub": "Tinggal pilih. Sisanya kami cek.",
+   "footer": "@whatsontangerang.id"
+  }
+ ]
+}
