@@ -1,0 +1,38 @@
+{
+ "nomor": 6,
+ "rubrik": "What's Opening",
+ "logo": "WOT",
+ "jenis": "Carousel",
+ "slides": [
+  {
+   "headline": "BARU BUKA DI PAGEDANGAN: 3 HAL SOAL PARKIR, HARGA, DAN ANAK SEBELUM KAMU DATANG.",
+   "sub": "Soft opening atau grand opening: cek fasilitas dan harga",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "Slide: lokasi dan jam buka [..]",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "Slide: fasilitas utama [..]",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "Slide: harga kisaran [..]",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "Slide: parkir [..]",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "Slide: Catatan WOT dan verdict",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "KIRIM KE PASANGAN!",
+   "sub": "Tinggal pilih. Sisanya kami cek.",
+   "footer": "@whatsontangerang.id"
+  }
+ ]
+}

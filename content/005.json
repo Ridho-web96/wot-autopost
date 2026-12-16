@@ -1,0 +1,34 @@
+{
+ "nomor": 5,
+ "rubrik": "What's Opening",
+ "logo": "WOT",
+ "jenis": "Reels",
+ "slides": [
+  {
+   "headline": "BARU BUKA DI GADING SERPONG: KAMI DATANG PEKAN PERTAMA, CEK HARGA DAN PARKIR.",
+   "sub": "Pekan pertama dibuka, kami datang untuk mengecek",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "Adegan 1: tampak depan dan suasana",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "Adegan 2: menu andalan [nama] seharga [harga]",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "Adegan 3: Catatan WOT: [kekurangan]",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "Adegan 4: verdict dan cocok untuk siapa",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "SIMPAN!",
+   "sub": "Tinggal pilih. Sisanya kami cek.",
+   "footer": "@whatsontangerang.id"
+  }
+ ]
+}

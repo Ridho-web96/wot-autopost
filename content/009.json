@@ -1,0 +1,38 @@
+{
+ "nomor": 9,
+ "rubrik": "What's Family",
+ "logo": "WOT",
+ "jenis": "Carousel",
+ "slides": [
+  {
+   "headline": "ANAK 3-7 TAHUN? 5 TEMPAT DI BSD DAN SERPONG YANG BENAR-BENAR RAMAH ANAK.",
+   "sub": "Setiap tempat sudah dicek apakah benar ramah anak",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "Tempat 1: [nama], usia [..], harga [..]",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "Tempat 2-4: [nama + usia + harga]",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "Tempat 5: [..]",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "Fasilitas: toilet, stroller, area main",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "Verdict WOT per tempat",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "KIRIM KE GRUP KELUARGA!",
+   "sub": "Tinggal pilih. Sisanya kami cek.",
+   "footer": "@whatsontangerang.id"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "nomor": 8,
+ "rubrik": "What's Opening",
+ "logo": "WOT",
+ "jenis": "Reels",
+ "slides": [
+  {
+   "headline": "TEMPAT BARU DI PAGEDANGAN DALAM 15 DETIK: MENU, HARGA, PARKIR.",
+   "sub": "Semua info penting dalam 15 detik",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "Teks layar 1: tempat baru, [area]",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "Teks layar 2: harga mulai [..]",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "Teks layar 3: parkir dan jam",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "Teks layar 4: verdict",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "FOLLOW!",
+   "sub": "Tinggal pilih. Sisanya kami cek.",
+   "footer": "@whatsontangerang.id"
+  }
+ ]
+}
