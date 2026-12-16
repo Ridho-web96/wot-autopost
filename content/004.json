@@ -1,0 +1,30 @@
+{
+ "nomor": 4,
+ "rubrik": "What's On Weekend",
+ "logo": "WOT",
+ "jenis": "Carousel",
+ "slides": [
+  {
+   "headline": "5 PILIHAN WEEKEND BARU, TANPA 1 PUN ULANGAN DARI PEKAN LALU. HARGA DAN PARKIR SUDAH DICEK.",
+   "sub": "Opsi baru, bukan pengulangan edisi 1",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "Pilihan 1-5: [nama + area + harga]",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "Setiap pilihan berbeda dari edisi 1",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "Verdict WOT dan Catatan WOT di tiap slide",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "SIMPAN!",
+   "sub": "Tinggal pilih. Sisanya kami cek.",
+   "footer": "@whatsontangerang.id"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "nomor": 2,
+ "rubrik": "What's On Weekend",
+ "logo": "WOT",
+ "jenis": "Carousel",
+ "slides": [
+  {
+   "headline": "CUKUP PILIH 1 DARI 5 INI UNTUK WEEKEND KELUARGA. HARGA DAN PARKIR SUDAH DICEK.",
+   "sub": "Setiap pilihan sudah lengkap dan ada verdict-nya",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "Pilihan 1: [nama], [area], [harga]",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "Pilihan 2: [nama], [area], [harga]",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "Pilihan 3: [nama], [area], [harga]",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "Pilihan 4-5: [nama + harga]",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "Verdict WOT per pilihan: [cocok untuk siapa]",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  },
+  {
+   "headline": "SIMPAN, PILIH SATU!",
+   "sub": "Tinggal pilih. Sisanya kami cek.",
+   "footer": "@whatsontangerang.id"
+  }
+ ]
+}

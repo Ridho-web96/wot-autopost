@@ -1,0 +1,20 @@
+{
+ "nomor": 7,
+ "rubrik": "What's Opening",
+ "logo": "WOT",
+ "jenis": "Feeds",
+ "slides": [
+  {
+   "headline": "BARU BUKA DI BINTARO: JAM BUKA DAN PARKIRNYA SUDAH KAMI CEK, RAMAH ANAK?",
+   "sub": "Info praktis dalam satu gambar",
+   "points": [
+    "Buka: [jam]",
+    "Alamat: [..]",
+    "Parkir: [motor/mobil, kapasitas]",
+    "Cocok untuk: [..]"
+   ],
+   "cta": "TAG TEMANMU YANG TINGGAL DI SANA!",
+   "footer": "Tinggal pilih. Sisanya kami cek."
+  }
+ ]
+}
